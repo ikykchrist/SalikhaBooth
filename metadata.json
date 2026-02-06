@@ -1,0 +1,7 @@
+{
+  "name": "SalikhaBooth",
+  "description": "A premium, kiosk-style photobooth web application designed for Android tablets. Features thermal printing integration via RawBT, Firebase cloud uploading, and a luxury aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
